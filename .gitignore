@@ -1,0 +1,12 @@
+# Environment variables
+.env
+passwords.txt
+webauthn_credentials.json
+
+# Python
+__pycache__/
+
+# macOS
+.DS_Store
+Icon?
+._*  
